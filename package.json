@@ -1,15 +1,15 @@
 {
   "name": "socketio",
-  "version": "1.0.0",
-  "description": "",
+  "version": "0.0.0",
+  "description": "A simple and lightweight chat.",
   "main": "server.js",
   "scripts": {
     "dev": "nodemon server.js",
     "start": "node server.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "keywords": ["chat", "socketio", "nodejs", "express"],
+  "author": "NineChu",
+  "license": "GPL-3.0-only",
   "type": "module",
   "dependencies": {
     "express": "^5.2.1",
